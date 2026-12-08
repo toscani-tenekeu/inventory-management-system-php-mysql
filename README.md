@@ -156,6 +156,6 @@ Il n’existe aucun compte ou mot de passe par défaut. Le premier administrateu
 
 ## Licence
 
-MIT — usage personnel et commercial autorisé avec conservation de la licence.
+Inventory Management System est un logiciel libre sous [licence MIT](LICENSE).
 
 Copyright © 2023–2026 Toscani Tenekeu.
